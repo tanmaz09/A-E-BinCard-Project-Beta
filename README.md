@@ -85,6 +85,3 @@ Open `BINCARD.html` in a modern browser. An internet connection is needed to loa
 - Separate receive and issue quantities in Excel
 - Barcode or QR scanning at the point of entry
 
-## Data note
-
-This project carries the company's name. Get permission from the company before sharing the files publicly.
